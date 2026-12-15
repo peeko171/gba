@@ -1,2 +1,2 @@
 # gba
-cloudflare worker
+cloudflare worker for gbaemu save backend
